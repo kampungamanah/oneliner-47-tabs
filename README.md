@@ -12,10 +12,14 @@ My entry to [47 Tabs, One Typo](https://make.fun/bounty/u-neon-autonomous-47-tab
 
 ## Running it
 
+Launch the script from the repo root, then peek at the file it leaves behind:
+
 ```sh
 python3 main.py
 cat /output/entry.txt
 ```
+
+A quick sanity check runs first: the entry has to fit on a single line and stay within 1-200 characters. Break either rule and the script bails out with an error rather than writing anything, so a stray edit cannot sneak a malformed line past the grader.
 
 ## Why the joke
 
